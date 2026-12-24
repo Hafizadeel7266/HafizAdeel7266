@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/hafiz-adeel-adeel-55055517/">
+  <a href="https://www.linkedin.com/in/hafiz-adeel-arif-55055517b/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:hafizadeel7266@gmail.com">
@@ -20,7 +20,7 @@
 
 ## 👤 Professional Summary
 
-**Senior Data Engineer** with deep expertise in designing and implementing enterprise-scale data platforms across cloud ecosystems. Specialized in building end-to-end data solutions that combine robust architecture, operational excellence, and business impact.
+**Data Engineer (3 Years)** with deep expertise in designing and implementing enterprise-scale data platforms across cloud ecosystems. Specialized in building end-to-end data solutions that combine robust architecture, operational excellence, and business impact.
 
 **Core Competencies:**
 - 🏗️ **Data Platform Architecture** – Designing scalable, resilient data systems from concept to production
@@ -37,7 +37,7 @@
 ## 💼 Professional Experience Highlights
 
 ### Data Engineering Excellence
-- ✅ Architected **multi-cloud data pipelines** across Azure and AWS, handling petabyte-scale datasets
+- ✅ Architected **multi-cloud data pipelines** across Azure and AWS
 - ✅ Implemented **production-grade dbt projects** with 90%+ test coverage and comprehensive documentation
 - ✅ Designed **semantic layers** enabling non-technical stakeholders to perform self-serve analytics
 - ✅ Built **agentic analytics systems** combining intelligent data retrieval with automated insights generation
@@ -249,7 +249,7 @@ I'm actively engaged with the data engineering community and open to collaborati
 - 🌐 **Speaking engagements and thought leadership**
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/hafiz-adeel-adeel-55055517/">
+  <a href="https://www.linkedin.com/in/hafiz-adeel-arif-55055517b/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:hafizadeel7266@gmail.com">
